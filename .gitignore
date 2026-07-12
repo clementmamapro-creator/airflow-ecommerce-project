@@ -1,0 +1,25 @@
+# Environnement Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.env
+venv/
+.venv/
+
+# Données sensibles
+data/*.csv
+data/*.json
+
+# Logs Airflow
+logs/
+*.log
+
+# Docker
+.docker/
+
+# VS Code
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
